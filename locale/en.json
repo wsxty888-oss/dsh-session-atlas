@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session Atlas",
+    "description": "Search every past session by keyword from the workspace header, then jump straight to the conversation where it happened.",
+    "detail": "docs/DETAIL.md"
+  }
+}
